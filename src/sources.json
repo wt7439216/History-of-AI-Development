@@ -1,0 +1,692 @@
+{
+ "0": [
+  "1943",
+  "https://link.springer.com/article/10.1007/BF02478259",
+  "McCulloch–Pitts: A Logical Calculus of the Ideas Immanent in Nervous Activity"
+ ],
+ "2": [
+  "1950",
+  "https://academic.oup.com/mind/article/LIX/236/433/986238",
+  "Turing: Computing Machinery and Intelligence"
+ ],
+ "4": [
+  "1956",
+  "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth | https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
+  "Dartmouth Summer Research Project on Artificial Intelligence"
+ ],
+ "7": [
+  "1958",
+  "https://doi.org/10.1037/h0042519",
+  "Rosenblatt: The Perceptron"
+ ],
+ "10": [
+  "1966",
+  "https://dlnext.acm.org/doi/full/10.1145/365153.365168",
+  "Weizenbaum: ELIZA"
+ ],
+ "12": [
+  "1969",
+  "https://mitpress.mit.edu/9780262630221/ | https://bnaskrecki.faculty.wmi.amu.edu.pl/nnets/_build/html/part6_synthesis/app_references.html | https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational",
+  "Minsky and Papert: Perceptrons"
+ ],
+ "14": [
+  "1974",
+  "https://www.actuaries.asn.au/research-analysis/history-of-ai-winters | https://www.open.edu/openlearn/digital-computing/from-boom-bust-the-ai-winter | https://zoo.cs.yale.edu/classes/cs200/lectures/AIACMFeb2024.pdf",
+  "First AI winter: commonly dated approximately 1974–1980"
+ ],
+ "15": [
+  "1980",
+  "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf | https://www.actuaries.asn.au/research-analysis/history-of-ai-winters | https://zoo.cs.yale.edu/classes/cs200/lectures/AIACMFeb2024.pdf",
+  "McDermott: R1 / XCON expert system"
+ ],
+ "17": [
+  "1986",
+  "https://www.nature.com/articles/323533a0 | https://bnaskrecki.faculty.wmi.amu.edu.pl/nnets/_build/html/part6_synthesis/app_references.html",
+  "Rumelhart–Hinton–Williams: Learning Representations by Back-propagating Errors"
+ ],
+ "18": [
+  "1987",
+  "https://www.actuaries.asn.au/research-analysis/history-of-ai-winters | https://www.open.edu/openlearn/digital-computing/from-boom-bust-the-ai-winter | https://zoo.cs.yale.edu/classes/cs200/lectures/AIACMFeb2024.pdf",
+  "Second AI winter: commonly dated approximately 1987–1993"
+ ],
+ "22": [
+  "1992",
+  "https://link.springer.com/article/10.1007/BF00992697 | https://proceedings.neurips.cc/paper/1991/file/68ce199ec2c5517597ce0a4d89620f55-Paper.pdf",
+  "Tesauro: TD-Gammon / Practical Issues in Temporal Difference Learning"
+ ],
+ "25": [
+  "1997",
+  "https://www.ibm.com/history/deep-blue",
+  "IBM Deep Blue defeats Garry Kasparov"
+ ],
+ "26": [
+  "1998",
+  "https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%2011/LeCun1998.pdf | https://ieeexplore.ieee.org/document/726791?arnumber=726791",
+  "LeCun et al.: LeNet-5 / Gradient-based Learning Applied to Document Recognition"
+ ],
+ "27": [
+  "2006",
+  "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+  "Hinton–Osindero–Teh: A Fast Learning Algorithm for Deep Belief Nets"
+ ],
+ "28": [
+  "2009",
+  "https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf | https://proceedings.neurips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf",
+  "ImageNet: A Large-Scale Hierarchical Image Database"
+ ],
+ "30": [
+  "2012",
+  "https://proceedings.neurips.cc/paper%5Ffiles/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+  "AlexNet: ImageNet Classification with Deep Convolutional Neural Networks"
+ ],
+ "31": [
+  "2013-12-19",
+  "https://arxiv.org/abs/1312.5602",
+  "DQN: Playing Atari with Deep Reinforcement Learning"
+ ],
+ "37": [
+  "2016-03",
+  "https://deepmind.google/research/alphago/ | https://www.nature.com/articles/nature16961 | https://www.alphago-games.com/#leesedol",
+  "AlphaGo defeats Lee Sedol 4–1"
+ ],
+ "38": [
+  "2017-06-12",
+  "https://arxiv.org/abs/1706.03762",
+  "Vaswani et al.: Attention Is All You Need / Transformer"
+ ],
+ "43": [
+  "2018-10-11",
+  "https://export.arxiv.org/abs/1810.04805",
+  "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+ ],
+ "47": [
+  "2020-05-28",
+  "https://openai.com/index/language-models-are-few-shot-learners/ | https://arxiv.org/abs/2005.14165",
+  "GPT-3: Language Models Are Few-Shot Learners"
+ ],
+ "50": [
+  "2020-11-30",
+  "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/ | https://www.nature.com/articles/s41586-021-03819-2",
+  "AlphaFold 2 at CASP14"
+ ],
+ "51": [
+  "2021-01-05",
+  "https://openai.com/index/dall-e/",
+  "DALL·E: Creating Images from Text"
+ ],
+ "56": [
+  "2022-08-22",
+  "https://stability.ai/news/stable-diffusion-public-release",
+  "Stable Diffusion public release"
+ ],
+ "58": [
+  "2022-11-30",
+  "https://openai.com/index/chatgpt/",
+  "ChatGPT research preview"
+ ],
+ "62": [
+  "2023-03-14",
+  "https://openai.com/index/gpt-4-research/ | https://www.youtube.com/watch?v=outcGtbnMuQ",
+  "GPT-4 announced"
+ ],
+ "70": [
+  "2024-01-17",
+  "https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+  "AlphaGeometry neuro-symbolic geometry solver"
+ ],
+ "71": [
+  "2024-02-15",
+  "https://openai.com/index/video-generation-models-as-world-simulators/ | https://openai.com/index/sora/",
+  "Sora research preview and technical report"
+ ],
+ "75": [
+  "2024-05-13",
+  "https://openai.com/index/hello-gpt-4o/",
+  "GPT-4o announced"
+ ],
+ "81": [
+  "2024-09-12",
+  "https://openai.com/index/introducing-openai-o1-preview/ | https://openai.com/index/learning-to-reason-with-llms/",
+  "OpenAI o1-preview reasoning models"
+ ],
+ "87": [
+  "2025-01-20",
+  "https://api-docs.deepseek.com/news/news250120 | https://github.com/deepseek-ai/DeepSeek-R1 | https://arxiv.org/abs/2501.12948",
+  "DeepSeek-R1 and DeepSeek-R1-Zero"
+ ],
+ "91": [
+  "2025-02-24",
+  "https://www.anthropic.com/news/claude-3-7-sonnet",
+  "Claude Code limited research preview"
+ ],
+ "111": [
+  "2025-07-21",
+  "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/ | https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+  "Gemini Deep Think officially graded at IMO 2025 gold-level 35/42"
+ ],
+ "118": [
+  "2025-09-04",
+  "https://github.com/openai/openai-icpc-2025 | https://the-decoder.com/openai-outperforms-humans-and-google-at-the-worlds-top-collegiate-programming-contest/ | https://worldfinals.icpc.global/scoreboard/2025/finals/",
+  "OpenAI system solves 12 of 12 ICPC 2025 World Finals problems"
+ ],
+ "133": [
+  "2026-01-27",
+  "https://www.kimi.com/blog/kimi-k2-5.html | https://github.com/MoonshotAI/Kimi-K2.5",
+  "Kimi K2.5 visual agentic intelligence"
+ ],
+ "154": [
+  "2026-03-05",
+  "https://openai.com/index/introducing-gpt-5-4/",
+  "GPT-5.4 reasoning and computer use"
+ ],
+ "179": [
+  "2026-05-20",
+  "https://openai.com/index/model-disproves-discrete-geometry-conjecture/ | https://arxiv.org/html/2605.20695",
+  "OpenAI internal model disproves the Erdős planar unit-distance conjecture"
+ ],
+ "206": [
+  "2026-08-01",
+  "https://openai.com/index/ten-advances-in-mathematics/ | https://cdn.openai.com/pdf/ten-proofs-oai.pdf",
+  "Ten advances 1: high-dimensional sphere packing and the Cohn–Elkies threshold"
+ ],
+ "229": [
+  "2026-09-08",
+  "https://openai.com/index/navier-stokes-solution/ | https://www.claymath.org/news/navier-stokes-announcement/ | https://www.nature.com/articles/d41586-026-02910-w | https://www.nature.com/articles/d41586-026-02886-7",
+  "AI 给出千禧年难题的一个解答（审核中）——OpenAI Navier–Stokes claim"
+ ],
+ "243": [
+  "2026-10-06",
+  "https://openai.com/index/sharing-ai-progress-in-mathematics/ | https://github.com/openai/math | https://github.com/openai/math/blob/main/overview.tex",
+  "OpenAI mathematical manuscript collection (Oct 6 release: 719 manuscripts in 372 families)"
+ ],
+ "1": [
+  "1948",
+  "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+  "Wiener: Cybernetics or Control and Communication in the Animal and the Machine"
+ ],
+ "3": [
+  "1955",
+  "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
+  "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence"
+ ],
+ "5": [
+  "1956",
+  "https://www.rand.org/content/dam/rand/pubs/papers/2024/P868.pdf",
+  "Newell and Simon: The Logic Theory Machine"
+ ],
+ "9": [
+  "1959",
+  "https://doi.org/10.1147/rd.33.0210 | https://link.springer.com/article/10.1007/BF00115009",
+  "Samuel: Some Studies in Machine Learning Using the Game of Checkers"
+ ],
+ "11": [
+  "1968",
+  "https://doi.org/10.1109/tssc.1968.300136 | https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf",
+  "Hart–Nilsson–Raphael: A* search"
+ ],
+ "13": [
+  "1973",
+  "https://www.actuaries.asn.au/research-analysis/history-of-ai-winters",
+  "Lighthill: Artificial Intelligence—A General Survey"
+ ],
+ "16": [
+  "1982",
+  "https://www.pnas.org/doi/10.1073/pnas.79.8.2554",
+  "Hopfield: Neural Networks and Physical Systems with Emergent Collective Computational Abilities"
+ ],
+ "19": [
+  "1988",
+  "https://link.springer.com/article/10.1007/BF00115009",
+  "Sutton: Learning to Predict by the Methods of Temporal Differences"
+ ],
+ "20": [
+  "1989",
+  "https://cs.rhul.ac.uk/home/chrisw/thesis.html | https://cs.rhul.ac.uk/~chrisw/new_thesis.pdf | https://link.springer.com/article/10.1007/BF00992698",
+  "Watkins: Learning from Delayed Rewards / Q-learning"
+ ],
+ "21": [
+  "1989",
+  "https://direct.mit.edu/neco/article-abstract/1/4/541/5515/Backpropagation-Applied-to-Handwritten-Zip-Code | http://yann.lecun.com/exdb/publis/pdf/lecun-89e.pdf",
+  "LeCun et al.: Backpropagation Applied to Handwritten Zip Code Recognition"
+ ],
+ "23": [
+  "1995",
+  "https://link.springer.com/article/10.1007/BF00994018",
+  "Cortes and Vapnik: Support-vector Networks / SVM"
+ ],
+ "24": [
+  "1997",
+  "https://www.bioinf.jku.at/publications/older/2604.pdf",
+  "Hochreiter and Schmidhuber: Long Short-Term Memory / LSTM"
+ ],
+ "29": [
+  "2011",
+  "https://www.ibm.com/history/watson-jeopardy",
+  "IBM Watson / DeepQA wins Jeopardy!"
+ ],
+ "32": [
+  "2014-06-10",
+  "https://arxiv.org/abs/1406.2661",
+  "Goodfellow et al.: Generative Adversarial Networks / GAN"
+ ],
+ "33": [
+  "2014-09-10",
+  "https://export.arxiv.org/abs/1409.3215",
+  "Sutskever–Vinyals–Le: Sequence to Sequence Learning with Neural Networks"
+ ],
+ "36": [
+  "2015-12-10",
+  "https://arxiv.org/abs/1512.03385",
+  "He et al.: Deep Residual Learning for Image Recognition / ResNet"
+ ],
+ "40": [
+  "2017-10-19",
+  "https://www.nature.com/articles/nature24270",
+  "AlphaGo Zero: Mastering the Game of Go without Human Knowledge"
+ ],
+ "42": [
+  "2018-06-11",
+  "https://openai.com/index/language-unsupervised/",
+  "GPT-1: Improving Language Understanding with Unsupervised Learning"
+ ],
+ "44": [
+  "2019-02-14",
+  "https://openai.com/index/better-language-models/",
+  "GPT-2: Better Language Models and Their Implications"
+ ],
+ "48": [
+  "2020-06-19",
+  "https://export.arxiv.org/abs/2006.11239 | https://arxiv.org/abs/2006.11239",
+  "Ho–Jain–Abbeel: Denoising Diffusion Probabilistic Models / DDPM"
+ ],
+ "49": [
+  "2020-10-22",
+  "https://arxiv.org/abs/2010.11929",
+  "Vision Transformer: An Image Is Worth 16x16 Words"
+ ],
+ "53": [
+  "2021-08-10",
+  "https://openai.com/index/openai-codex/",
+  "OpenAI Codex private beta API"
+ ],
+ "57": [
+  "2022-10-05",
+  "https://deepmind.google/discover/blog/discovering-novel-algorithms-with-alphatensor/",
+  "AlphaTensor discovers matrix multiplication algorithms"
+ ],
+ "59": [
+  "2022-12-05",
+  "https://indianexpress.com/article/technology/tech-news-technology/openai-chatgpt-crosses-1-million-users-ceo-says-they-might-have-to-monetise-this-8306997/ | https://research.contrary.com/report/chatgpt-s-first-million-users",
+  "ChatGPT crosses one million users — Sam Altman statement"
+ ],
+ "61": [
+  "2023-02-24",
+  "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+  "LLaMA foundational language models"
+ ],
+ "64": [
+  "2023-04-05",
+  "https://ai.meta.com/blog/segment-anything-foundation-model-image-segmentation/",
+  "Segment Anything Model and SA-1B"
+ ],
+ "68": [
+  "2023-12-06",
+  "https://blog.google/technology/ai/google-gemini-ai/",
+  "Gemini 1.0 announced"
+ ],
+ "73": [
+  "2024-03-04",
+  "https://www.anthropic.com/news/claude-3-family",
+  "Claude 3 family — Opus and Sonnet available"
+ ],
+ "74": [
+  "2024-05-08",
+  "https://www.nature.com/articles/s41586-024-07487-w",
+  "AlphaFold 3 biomolecular interaction structure prediction"
+ ],
+ "79": [
+  "2024-07-25",
+  "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+  "AlphaProof and AlphaGeometry 2 achieve 28/42 on IMO 2024"
+ ],
+ "82": [
+  "2024-10-08",
+  "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+  "Nobel Prize in Physics 2024 to John J. Hopfield and Geoffrey Hinton"
+ ],
+ "84": [
+  "2024-10-22",
+  "https://www.anthropic.com/news/3-5-models-and-computer-use",
+  "Claude 3.5 Sonnet computer-use public beta"
+ ],
+ "85": [
+  "2024-11-25",
+  "https://www.anthropic.com/news/model-context-protocol",
+  "Model Context Protocol announced and open-sourced"
+ ],
+ "86": [
+  "2024-12-26",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V3 API release"
+ ],
+ "88": [
+  "2025-01-28",
+  "https://www.unitree.com/cn/about/ | https://www.unitree.com/operate/bot/",
+  "Unitree H1 robots perform YangBot at CCTV Spring Festival Gala"
+ ],
+ "93": [
+  "2025-03-12",
+  "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/",
+  "Gemini Robotics and Gemini Robotics-ER"
+ ],
+ "95": [
+  "2025-04-29",
+  "https://qwenlm.github.io/blog/qwen3/",
+  "Qwen3 thinking and non-thinking model family"
+ ],
+ "100": [
+  "2025-05-20",
+  "https://blog.google/technology/ai/google-flow-veo-ai-filmmaking-tool/",
+  "Flow filmmaking tool and Veo 3 early access"
+ ],
+ "109": [
+  "2025-07-17",
+  "https://openai.com/index/introducing-chatgpt-agent/",
+  "ChatGPT agent"
+ ],
+ "115": [
+  "2025-08-07",
+  "https://openai.com/index/introducing-gpt-5/",
+  "GPT-5 unified model system"
+ ],
+ "125": [
+  "2025-11-06",
+  "https://www.kimi.com/blog",
+  "Kimi K2 Thinking"
+ ],
+ "126": [
+  "2025-11-18",
+  "https://blog.google/products/gemini/gemini-3/",
+  "Gemini 3 Pro preview and Deep Think announcement"
+ ],
+ "129": [
+  "2025-12-01",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V3.2 and V3.2-Speciale"
+ ],
+ "137": [
+  "2026-02-05",
+  "https://www.anthropic.com/news/claude-opus-4-6",
+  "Claude Opus 4.6"
+ ],
+ "145": [
+  "2026-02-16",
+  "https://www.unitree.com/cn/about/ | https://support.unitree.com/home/zh/rl_gym",
+  "Unitree G1 and H2 perform WuBot at CCTV Spring Festival Gala"
+ ],
+ "146": [
+  "2026-02-16",
+  "https://github.com/QwenLM/Qwen3.5",
+  "Qwen3.5-397B-A17B"
+ ],
+ "157": [
+  "2026-03-25",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Lyria 3 Clip and Pro API previews"
+ ],
+ "175": [
+  "2026-04-24",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V4-Pro and V4-Flash initial API release"
+ ],
+ "185": [
+  "2026-06-09",
+  "https://www.anthropic.com/news/claude-fable-5-mythos-5 | https://www.anthropic.com/claude/fable",
+  "Claude Fable 5 and Claude Mythos 5"
+ ],
+ "195": [
+  "2026-07-09",
+  "https://openai.com/index/gpt-5-6/",
+  "GPT-5.6 Sol; Terra; Luna general availability"
+ ],
+ "196": [
+  "2026-07-16",
+  "https://www.kimi.com/blog | https://www.kimi.ai/blog/kimi-k3",
+  "Kimi K3 service launch"
+ ],
+ "218": [
+  "2026-08-12",
+  "https://github.com/QwenLM",
+  "Qwen3.8-2.4T-A95B open weights"
+ ],
+ "222": [
+  "2026-08-21",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V4-Flash-Vision-Exp"
+ ],
+ "227": [
+  "2026-09-03",
+  "https://openai.com/index/safety-overview-gpt-6-astra/ | https://openai.com/research/index/release/",
+  "GPT-6 Astra announcement and initial deployment"
+ ],
+ "230": [
+  "2026-09-10",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V4.1-Flash"
+ ],
+ "237": [
+  "2026-09-22",
+  "https://openai.com/research/index/release/ | https://cdn.openai.com/pdf/gpt-6-october.pdf",
+  "GPT-6 Sol and GPT-6 Luna initial release"
+ ],
+ "238": [
+  "2026-09-22",
+  "https://www.anthropic.com/news/claude-opus-5-5 | https://www.anthropic.com/news",
+  "Claude Opus 5.5"
+ ],
+ "251": [
+  "2026-10-13",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Gemini 4 Argon"
+ ],
+ "97": [
+  "2025-04-30",
+  "https://github.com/deepseek-ai/DeepSeek-Prover-V2",
+  "DeepSeek-Prover-V2 formal theorem proving"
+ ],
+ "124": [
+  "2025-11-27",
+  "https://github.com/deepseek-ai/DeepSeek-Math-V2",
+  "DeepSeekMath-V2 self-verifiable mathematical reasoning"
+ ],
+ "132": [
+  "2025-12-19",
+  "https://arxiv.org/abs/2512.17260",
+  "Seed-Prover 1.5 learning from formal feedback"
+ ],
+ "141": [
+  "2026-02-11",
+  "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/",
+  "Aletheia research agent powered by Gemini Deep Think"
+ ],
+ "203": [
+  "2026-07-30",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Gemini Robotics ER 2 standard and streaming previews"
+ ],
+ "new1": [
+  "2026-10-27",
+  "https://deepmind.google/models/genie/ | https://ai.google.dev/gemini-api/docs/changelog",
+  "Google DeepMind · Genie 4 interactive real-time world model"
+ ],
+ "new2": [
+  "2026-11-24",
+  "https://openai.com/index/searching-for-distant-planets-with-astra/",
+  "Searching for distant planets with Astra"
+ ],
+ "new3": [
+  "2026-12-04",
+  "https://www.alibabacloud.com/help/en/model-studio/newly-released-models | https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "Qwen4-35B-A3B · 国际站上线日期，语言模型部分的参数口径见模型卡"
+ ],
+ "new4": [
+  "2026-12-14",
+  "https://api-docs.deepseek.com/updates/",
+  "DeepSeek-V4.1-Flash-1214 Update"
+ ],
+ "new5": [
+  "2026-12-17",
+  "https://www.anthropic.com/conjectures | https://conjectures.claude.com/genome-gazing | https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+  "Anthropic · Claude Conjectures · 270 conjectures"
+ ],
+ "new6": [
+  "2026-12-18",
+  "https://openai.com/index/introducing-gpt-live-1-2/",
+  "Introducing GPT-Live-1.2 with full-duplex video"
+ ],
+ "oct": [
+  "2026-11-04",
+  "https://openai.com/index/introducing-images-2-6/",
+  "Introducing Images 2.6"
+ ],
+ "nov1": [
+  "2026-11-09",
+  "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "Introducing Claude Fable 5.2 and Claude Mythos 5.2"
+ ],
+ "nov2": [
+  "2026-11-16",
+  "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+  "Qwen4-Max · 国际站上架"
+ ],
+ "nov3": [
+  "2026-11-17",
+  "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+  "Introducing GPT-6.2 Astra and Sol"
+ ],
+ "d2": [
+  "2026-12-02",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Gemini 4 Live"
+ ],
+ "d8": [
+  "2026-12-08",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "Nano Banana 3 in Search"
+ ],
+ "d11": [
+  "2026-12-11",
+  "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "Introducing GPT-6.3 Astra"
+ ],
+ "d14": [
+  "2026-12-14",
+  "https://openai.com/index/meet-skydive/",
+  "Meet Skydive"
+ ],
+ "d16": [
+  "2026-12-16",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Gemini Live 1"
+ ],
+ "d18": [
+  "2026-12-18",
+  "https://ai.google.dev/gemini-api/docs/changelog",
+  "Gemini Helium"
+ ],
+ "quant": [
+  "2026-12-15",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "How Gemini 4 is helping scientists accelerate their research"
+ ],
+ "end": [
+  "2026-12-19",
+  "",
+  "统计截止日"
+ ],
+ "cutoff": [
+  "2026-12-19",
+  "",
+  "统计截止日"
+ ],
+ "needle": [
+  "2026-10-26",
+  "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+  "Working with academic communities to build scientific understanding · Local smoothing and the Kakeya conjecture"
+ ],
+ "rh": [
+  "2026-11-20",
+  "https://www.claymath.org/news/millennium-prize-problems-update/ | https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/ | https://www.quantamagazine.org/update/169564/ | https://www.claymath.org/millennium/riemann-hypothesis/",
+  "Levent Alpöge (Anthropic / Claude) · 广义黎曼猜想约 1700 万行 Lean 证明公告；同日 Alpöge 与 Buckmaster 公布无外力 3D 纳维–斯托克斯奇点工作"
+ ],
+ "dozen": [
+  "2026-12-12",
+  "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-12-2026 | https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-384 | https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/README.md",
+  "OpenAI · 12 new manuscripts (families 382, 383, 384)"
+ ],
+ "beal": [
+  "2026-12-14",
+  "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-14-2026 | https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-385 | https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/README.md",
+  "OpenAI · Beal’s conjecture and 4 new manuscripts (cumulative 752 manuscripts in 380 families by Dec 19)"
+ ],
+ "review": [
+  "2026-12-04",
+  "https://www.claymath.org/news/millennium-prize-problems-update/",
+  "Clay Mathematics Institute · Millennium Prize Problems Update"
+ ],
+ "claudeproof": [
+  "2026-12-07",
+  "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-12-2026 | https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "Alpöge 公告 · 公开定理陈述"
+ ],
+ "sci26": [
+  "2026-12-17",
+  "https://doi.org/10.1126/science.aep0959",
+  "Tom Howarth · Math’s metamorphosis · Science 2026 Breakthrough of the Year"
+ ],
+ "quasi": [
+  "2026-10-06",
+  "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-003 | https://openai.com/index/our-new-blog-for-science/",
+  "OpenAI · The quasi-Riemann hypothesis (family 003)"
+ ],
+ "tensors": [
+  "2026-11-24",
+  "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#november-24-2026",
+  "OpenAI · Euclidean tensor geometry and its applications"
+ ],
+ "83": [
+  "2024-10-09",
+  "https://www.nobelprize.org/prizes/chemistry/2024/press-release/ | https://www.nobelprize.org/prizes/physics/2024/press-release/",
+  "Nobel Prize 2024: Chemistry (David Baker, Demis Hassabis, John Jumper) & Physics (John Hopfield, Geoffrey Hinton)"
+ ],
+ "turing25": [
+  "2025-03-31",
+  "https://arxiv.org/abs/2503.23674",
+  "Jones & Bergen (UCSD): Large Language Models Pass the Turing Test (GPT-4.5 judged human 73% in 3-party test)"
+ ],
+ "98": [
+  "2025-05-14",
+  "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+  "Google DeepMind · AlphaEvolve evolutionary coding agent for algorithm discovery"
+ ],
+ "metr": [
+  "2026-01-29",
+  "https://metr.org/blog/2026-1-29-time-horizon-1-1/ | https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+  "METR TH1.1: AI 50%-success human-equivalent task horizon doubling every ~4.3 months since 2023"
+ ],
+ "seedance": [
+  "2026-02-12",
+  "https://seed.bytedance.com/posts/seedance-2.0",
+  "ByteDance Seed · Seedance 2.0 unified multimodal audio-video generation"
+ ],
+ "mythos": [
+  "2026-04-07",
+  "https://www.anthropic.com/news/project-glasswing",
+  "Anthropic · Claude Mythos Preview & Project Glasswing (sandbox escape in evaluation & zero-day discovery)"
+ ],
+ "unforced_ns": [
+  "2026-11-20",
+  "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+  "Alpöge & Buckmaster · AI-assisted blowup constructions for unforced 3D Euler and Navier–Stokes equations"
+ ]
+}

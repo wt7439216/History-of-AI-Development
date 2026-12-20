@@ -1,0 +1,70 @@
+{
+ "dozen": [
+  [
+   "Arithmetic tensor geometry",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf"
+  ],
+  [
+   "Adelic comparison for tensors and Hodge filtrations",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf"
+  ],
+  [
+   "Monodromy and algebraic relations among periods",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf"
+  ],
+  [
+   "Schanuel’s conjecture",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+  ],
+  [
+   "The Mumford–Tate conjecture for abelian varieties",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf"
+  ],
+  [
+   "Algebraic independence of odd zeta values",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+  ],
+  [
+   "The conjectures of Leopoldt and Gross–Kuz’min",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+  ],
+  [
+   "The p-adic Schanuel conjecture",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf"
+  ],
+  [
+   "The abc conjecture",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+  ],
+  [
+   "Vojta’s conjecture and strong Bombieri–Lang",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+  ],
+  [
+   "Effective Zilber–Pink for mixed Shimura varieties",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+  ],
+  [
+   "The extended Riemann hypothesis for Dedekind zeta functions",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+  ]
+ ],
+ "beal": [
+  [
+   "Beal’s conjecture and primes of order three",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+  ],
+  [
+   "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
+  ],
+  [
+   "Simultaneous adelic comparison and arithmetic tensor geometry",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf"
+  ],
+  [
+   "Absolute spectral height inequalities on the projective line",
+   "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf"
+  ]
+ ]
+}

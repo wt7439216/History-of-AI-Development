@@ -1,0 +1,85 @@
+1 控制论把「反馈」带进机器研究
+3 达特茅斯提案写下「人工智能」
+5 逻辑理论机尝试证明数学定理
+9 塞缪尔让程序从跳棋对局中学习
+11 A* 算法借助启发式信息寻找路径
+13 英国莱特希尔报告质疑 AI 研究进展
+16 霍普菲尔德网络从残缺线索恢复记忆
+19 时序差分学习用新预测修正旧预测
+20 Q 学习让程序自己估计行动价值
+21 神经网络开始辨认手写邮编
+23 支持向量机寻找间隔更宽的分界线
+24 LSTM 让网络保留更久远的信息
+29 IBM 沃森在电视问答赛中夺冠
+32 生成对抗网络让两个模型互相较量
+33 序列到序列模型学习整句翻译
+36 ResNet 让深层网络更容易训练
+40 AlphaGo Zero 不看人类棋谱也能学棋
+42 初代 GPT 先读大量文本，再学具体任务
+44 GPT-2 展示长段文本续写
+48 扩散模型学习逐步去除噪声
+49 视觉 Transformer 把图像切成小块来读
+53 Codex 把自然语言指令转成代码
+57 AlphaTensor 搜索矩阵乘法算法
+59 据团队披露，ChatGPT 五天用户突破百万
+61 Meta 推出面向研究者的 LLaMA
+64 Segment Anything 能按提示分割图像
+68 谷歌发布多模态模型 Gemini 1.0
+70 AlphaGeometry 解出 25 / 30 道历届奥数几何题
+73 Claude 3 系列发布
+74 AlphaFold 3 预测生物分子间相互作用
+79 AlphaProof 与 AlphaGeometry 2 达奥数银牌水平（28/42）
+82 霍普菲尔德与辛顿获诺贝尔物理学奖
+84 Claude 3.5 Sonnet 开放电脑操作测试
+85 Anthropic 开源模型上下文协议 MCP
+86 DeepSeek-V3 上线，低成本训练震动业界
+88 16 台宇树 H1 人形机器人登上春晚舞台
+93 Gemini Robotics 把自然语言指令转成物理动作
+95 千问 Qwen3 支持自由切换思考模式
+97 DeepSeek-Prover-V2 用 Lean 4 写形式化证明
+98 AlphaEvolve 用进化搜索自动发现新算法
+100 Veo 3 生成视频的同时原生合成声音
+109 ChatGPT 智能体开始自主执行多步网页任务
+115 GPT-5 上线，在快答与深度推理间自动切换
+125 Kimi K2 Thinking 强化长程深度思考
+126 Gemini 3 Pro 预览版与 Deep Think 发布
+124 DeepSeekMath-V2 训练模型自检自然语言证明
+129 DeepSeek-V3.2 发布
+132 Seed-Prover 1.5 借形式化反馈持续改进证明
+133 Kimi K2.5 演示最多百个子智能体并行协作
+137 Claude Opus 4.6 发布
+141 谷歌发布数学研究智能体 Aletheia
+145 人形机器人在春晚舞台表演武术
+146 千问 Qwen3.5 推出多模态视觉语言模型
+157 Lyria 3 开放高质量音乐生成接口预览
+175 DeepSeek-V4 双版本开放预览
+185 Claude Fable 5 与 Mythos 5 亮相
+195 GPT-5.6 系列全面开放
+196 Kimi K3 上线
+203 谷歌预览 Gemini Robotics ER 2 空间推理
+218 千问 3.8 旗舰 2.4T 模型开放权重
+222 DeepSeek 测试原生视觉理解接口
+227 OpenAI 公布 GPT-6 Astra
+230 DeepSeek-V4.1-Flash 支持原生视觉
+237 GPT-6 Sol 与 Luna 发布
+238 Anthropic 推出 Claude Opus 5.5
+quasi OpenAI 公布拟黎曼猜想的证明手稿
+251 Gemini 4 Argon 发布，强化 3D 空间理解
+oct OpenAI 推出 Images 2.6
+nov1 Claude Fable 与 Mythos 更新至 5.2
+nov2 阿里云国际站上线 Qwen4-Max
+nov3 GPT-6.2 Astra 与 Sol 发布
+unforced_ns 同日：Alpöge 与 Buckmaster 公布无外力 3D 流体方程奇点工作
+new2 天文爱好者借助 Astra 在望远镜档案中发现行星候选体
+tensors OpenAI 公开张量几何等 9 篇数学手稿
+d2 Gemini 4 Live 开放实时交互接口
+review 克雷数学研究所回应黎曼猜想，强调仍需学界深入理解
+new3 阿里云上线 Qwen4-35B-A3B 稀疏开源模型
+claudeproof 阿尔珀格公布 abc 等问题的 Lean 形式化陈述
+d8 Nano Banana 3 接入谷歌搜索
+d11 OpenAI 推出 GPT-6.3 Astra
+d14 Skydive 让 ChatGPT 实时操作 Mac
+new4 DeepSeek-V4.1-Flash 更新并行工具调用
+d16 Gemini Live 1 正式发布
+sci26 ★ 《科学》将 AI 推动的数学变革评为 2026 年度突破
+d18 Gemini Helium 正式开放

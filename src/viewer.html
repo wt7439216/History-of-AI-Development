@@ -1,0 +1,106 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 发展史 · [[CUT]] · 时间线与出处</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--co:#ffce83;--line:#ffffff21}
+body{margin:0;background:#0b1015;color:#efece4;font:16px/1.7 "Microsoft YaHei",sans-serif}
+main{max-width:1900px;margin:auto;padding:2vw 3vw 5vw}
+header,nav,.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;padding-bottom:1.5vw;border-bottom:1px solid var(--line);margin-bottom:2vw}
+h1,h2,h3{font-family:"Noto Serif SC",STSong,serif;font-weight:700;margin:0}
+h1{font-size:clamp(1.75rem,3vw,3.4rem);letter-spacing:.02em}
+h2{font-size:1.5rem}h3{font-size:1.2rem;line-height:1.55}
+time,small,.note,summary{font-size:.88rem;color:#afbac3}
+header span,.seek,time{color:var(--co);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+header span{font:1.3rem Georgia,serif}
+a{color:#a8daeb;text-decoration:none;overflow-wrap:anywhere}
+a:hover{text-decoration:underline}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(390px,1fr);gap:3vw}
+.player{position:sticky;top:20px;align-self:start}
+video{display:block;width:100%;aspect-ratio:16/9;outline:1px solid #ffffff14;background:black}
+select,button,input{font:inherit;font-size:.9rem;border:1px solid var(--line);border-radius:5px;background:#121921;color:inherit;padding:.52em .81em;max-width:100%}
+button,select,summary{cursor:pointer}
+select{min-width:0;flex:1}input{width:100%}
+button:hover,button[aria-pressed=true]{color:var(--co);border-color:#ffd28480;background:#49382355}
+nav{margin:14px 0}
+article{display:grid;grid-template-columns:77px minmax(0,1fr);align-items:start;gap:15px;padding:20px 10px;border-top:1px solid var(--line);border-radius:6px;transition:background .25s}
+article.active{background:#ffce8314;outline:1px solid #ffce8344}
+section small{display:block;overflow-wrap:anywhere;font:14px/1.6 Georgia,"Microsoft YaHei",serif;color:#91a1ae}
+article[hidden],p:empty{display:none}
+.tools{padding:12px 0;gap:7px}
+.links{display:flex;gap:4px 15px;flex-wrap:wrap;font-size:.85em;margin-top:6px}
+p{margin:.5em 0 .8em}
+.controls{background:#0b1015f8;backdrop-filter:blur(10px);position:sticky;top:0;padding:8px 0;z-index:2}
+details{margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:.87rem;color:#b4bec5}
+summary{color:var(--co)}
+.recap{background:none;color:#a8daeb;border:0;padding:3px 4px;text-align:left}
+.recap:hover{background:none;text-decoration:underline}
+.count{color:#aab5bc;font-size:.82em;display:inline-block;margin-left:9px}
+.quick{display:flex;flex-wrap:wrap;gap:6px}.papers{padding:6px 0;border:0}.papers li{margin:0 0 10px}.papers ol{padding-left:24px}
+@media(max-width:940px){.layout{display:block}main{padding:15px}.player{position:static}.controls{margin-top:20px}header{gap:0;margin-bottom:16px}article{grid-template-columns:67px 1fr}.seek{padding:7px 2px}h3{font-size:1.06rem}}
+</style>
+<main>
+<header><h1>AI 发展史 · 时间线与出处</h1><span>[[CUT]]　[[DURATION]]　·　1943 — 2026.12.19</span></header>
+<div class="layout">
+<div class="player">
+<video controls playsinline id="screen" preload="metadata" poster="AI发展史_封面.png" src="[[STEM]]_1080p60.mp4"></video>
+<nav><select id="chap" aria-label="跳转到章节">[[CHAPTERS]]</select><button id="quality">切换至 4K</button></nav>
+<p class="note">点击时间码跳转对应事件，播放时右侧会自动高亮当前条目。单遍完整原曲（05:43），全节点卡整小节重拍。横轴压缩较早年份，曲线起伏用于叙事示意。</p>
+<div class="quick">
+<button data-goto="58">ChatGPT 加速拐点</button>
+<button data-goto="turing25">通过图灵测试</button>
+<button data-goto="mythos">Mythos 安全拐点</button>
+<button data-goto="rh">黎曼猜想 &amp; 无外力 NS</button>
+<button data-goto="dozen">一天 12 篇手稿</button>
+<button data-goto="new5">270 条生物学猜想</button>
+</div>
+<details><summary>统计口径与资料说明</summary>
+<p>选取 51 个主要节点与 85 条同期进展（共计 136 条）。日期以论文、比赛或官方首发公告为准；2026 年 12 月 19 日为资料统计截点。</p>
+<p>1943 年至 2022 年取年份差约 79 年；2022 年 11 月 30 日至 2026 年 12 月 19 日按公历相减为 1,480 天。片尾「距上一项」仅对应表内相邻两项的公开日期差。</p>
+<details><summary>片尾六个节点与日期间隔</summary><ol>[[RECAP]]</ol></details>
+<p>数学与科研进展严格区分研究主张、Lean 形式化核验、同行评议与奖项认定。</p>
+</details>
+<details><summary>参考作品、音乐与图像署名</summary>
+<p>参考 <a href="https://www.bilibili.com/video/BV1dgnG62E33">《一口气看完 AI 发展史｜时间开始加速了》</a>。早期年表线索与节拍分析工具参考 Nyarlathoteppppp 的 <a href="https://github.com/Nyarlathoteppppp/video-claude">video-claude</a>（MIT）。</p>
+<p>音乐使用委托方提供的 <a href="https://www.bilibili.com/video/BV1WNsVz9EhB">《辞九门回忆 + 莫问归期 DJ》0.9×</a> 单遍完整版（无拼接循环），经寒冬低通滤波、加速前蓄力与侧链压低重混。公开传播前请核实音乐授权。</p>
+<p>感知机蓝图取自 John C. Hay &amp; Albert E. Murray（1960，公有领域）；深蓝照片出自 James the photographer / Jim Gardner（CC BY 2.0，Wikimedia Commons）。</p>
+</details>
+</div>
+<div>
+<div class="controls"><h2>事件索引 <span id="count" class="count"></span></h2>
+<div class="tools"><button data-mode="all" aria-pressed="true">全部</button><button data-mode="main">主要节点</button><button data-mode="math">数学进展</button><button data-mode="science">科学研究</button><button data-mode="new">原片之后</button></div>
+<input id="find" type="search" placeholder="搜索事件、日期或来源" aria-label="搜索事件、日期或来源"></div>
+<div id="rows">[[LIST]]</div>
+</div></div></main>
+<script>
+const $=id=>document.getElementById(id),v=$('screen'),rows=[...document.querySelectorAll('article')],btns=[...document.querySelectorAll('[data-mode]')];
+let mode='all',ultra=false,lastActive=null;
+function jump(t){v.currentTime=Number(t);v.play().catch(()=>{});if(innerWidth<941)v.scrollIntoView({block:'center',behavior:'smooth'})}
+$('chap').onchange=e=>jump(e.target.value);
+v.ontimeupdate=()=>{
+ const ct=v.currentTime;
+ if(document.activeElement!==$('chap'))$('chap').selectedIndex=Math.max(0,Array.from($('chap').options).filter(x=>Number(x.value)<=ct+.01).length-1);
+ // Highlight active main event during playback
+ let cur=null;
+ for(const r of rows){if(r.dataset.main==='1'&&Number(r.dataset.time)<=ct+.05)cur=r;}
+ if(cur!==lastActive){if(lastActive)lastActive.classList.remove('active');if(cur)cur.classList.add('active');lastActive=cur;}
+};
+document.querySelectorAll('.seek').forEach(b=>b.onclick=()=>jump(b.dataset.time));
+$('quality').onclick=()=>{let t=v.currentTime,play=!v.paused;ultra=!ultra;v.src='[[STEM]]_'+(ultra?'4K60':'1080p60')+'.mp4';v.onloadedmetadata=()=>{v.currentTime=t;if(play)v.play().catch(()=>{});v.onloadedmetadata=null};$('quality').textContent=ultra?'切换至 1080p':'切换至 4K'};
+function filter(){let n=0,q=$('find').value.trim().toLowerCase();for(let r of rows){
+let match=mode==='all'||(mode==='new'?r.dataset.date>'2026-10-18':r.dataset[mode]==='1');
+r.hidden=!(match&&r.textContent.toLowerCase().includes(q));if(!r.hidden)n++}
+$('count').textContent=n+' 条'}
+btns.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;btns.forEach(e=>e.setAttribute('aria-pressed',String(e===b)));filter();document.querySelector('.controls').scrollIntoView({block:'start'})});
+$('find').oninput=filter;filter();
+function highlight(id,play){
+ let el=$('event-'+id);if(!el)return;
+ $('find').value='';mode='all';btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode==='all')));filter();
+ if(innerWidth>=941)scrollTo({top:scrollY+el.getBoundingClientRect().top-document.querySelector('.controls').offsetHeight-15,behavior:'instant'});
+ let t=+el.querySelector('.seek').dataset.time;
+ if(play)jump(t);else{let set=()=>{v.currentTime=t};if(v.readyState)set();else v.addEventListener('loadedmetadata',set,{once:true})}
+}
+document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>highlight(b.dataset.goto,true));
+if(location.hash)highlight(location.hash.slice(1),false);
+</script></html>
